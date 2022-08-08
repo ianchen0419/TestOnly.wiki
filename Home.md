@@ -1,6 +1,11 @@
 Welcome to the TestOnly wiki!
 
-Here is a simple flow chart:
+## 目次
+
+* [グラフ](#グラフ)
+* [まとめ](#まとめ)
+
+## グラフ
 
 ```mermaid
 graph TD;
@@ -9,6 +14,11 @@ graph TD;
     B-->D;
     C-->D;
 ```
+
+## まとめ
+
+内容です
+
 
 
 
